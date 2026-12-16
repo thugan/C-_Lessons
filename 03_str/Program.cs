@@ -119,5 +119,5 @@ do
     builder.Append(word7);
 }
 while (!word7.EndsWith("."));
-
+ 
 Console.WriteLine($"Result : {builder}");
